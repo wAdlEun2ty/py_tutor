@@ -1,0 +1,43 @@
+diff --git a/docs/.nojekyll b/docs/.nojekyll
+new file mode 100644
+index 0000000..e69de29
+diff --git a/docs/README.md b/docs/README.md
+new file mode 100644
+index 0000000..6d58f94
+--- /dev/null
++++ b/docs/README.md
+@@ -0,0 +1,2 @@
++# py_tutor
++Learn Python From Scratch
+diff --git a/docs/index.html b/docs/index.html
+new file mode 100644
+index 0000000..04dd4a7
+--- /dev/null
++++ b/docs/index.html
+@@ -0,0 +1,22 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++  <meta charset="UTF-8">
++  <title>Document</title>
++  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
++  <meta name="description" content="Description">
++  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
++  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
++</head>
++<body>
++  <div id="app"></div>
++  <script>
++    window.$docsify = {
++      name: '',
++      repo: ''
++    }
++  </script>
++  <!-- Docsify v4 -->
++  <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
++</body>
++</html>
+diff --git a/resources/img/logo/image.png b/resources/img/logo/image.png
+new file mode 100644
+index 0000000..e781617
+Binary files /dev/null and b/resources/img/logo/image.png differ
