@@ -1,0 +1,12 @@
+[ai_commit]
+model = "deepseek-coder-v2"
+style = "conventional"  # Gaya commit (conventional/opensource)
+auto_commit = false  # Otomatis commit tanpa konfirmasi
+auto_push = false   # Otomatis push setelah commit
+
+# Prompt tambahan untuk AI
+prompt = """
+Harap fokus pada perubahan di modul autentikasi.
+Perubahan ini terkait issue #123.
+Gunakan bahasa Inggris profesional dengan gaya open source.
+"""

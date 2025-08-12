@@ -1,0 +1,1 @@
+python3 .bin/cov_commit.ai.py --p foo.toml
